@@ -49,3 +49,4 @@ Không commit dữ liệu, `runs/`, `.pt`, `.onnx`, `.zip`.
 ## Báo cáo
 
 Ghi lại mọi bộ dữ liệu công khai đã dùng: tên, link, giấy phép, số ảnh, cách ánh xạ về 11 lớp.
+# Hackathon_AITC
